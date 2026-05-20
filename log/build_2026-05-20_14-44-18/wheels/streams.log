@@ -1,0 +1,29 @@
+[0.006s] Invoking command in '/home/adhil/ad_ws/build/wheels': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/adhil/ad_ws/build/wheels -- -j12 -l12
+[0.036s] [35m[1mConsolidate compiler generated dependencies of target subscriber[0m
+[0.036s] [35m[1mConsolidate compiler generated dependencies of target publisher[0m
+[0.045s] [ 75%] Built target publisher
+[0.045s] [ 75%] [32mBuilding CXX object CMakeFiles/subscriber.dir/scripts/subscriber.cpp.o[0m
+[5.071s] [100%] [32m[1mLinking CXX executable subscriber[0m
+[5.295s] [100%] Built target subscriber
+[5.302s] Invoked command in '/home/adhil/ad_ws/build/wheels' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/adhil/ad_ws/build/wheels -- -j12 -l12
+[5.308s] Invoking command in '/home/adhil/ad_ws/build/wheels': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/adhil/ad_ws/build/wheels
+[5.312s] -- Install configuration: ""
+[5.312s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/lib/wheels/publisher
+[5.312s] -- Installing: /home/adhil/ad_ws/install/wheels/lib/wheels/subscriber
+[5.314s] -- Set runtime path of "/home/adhil/ad_ws/install/wheels/lib/wheels/subscriber" to ""
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/package_run_dependencies/wheels
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/parent_prefix_path/wheels
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/ament_prefix_path.sh
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/ament_prefix_path.dsv
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/path.sh
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/path.dsv
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.bash
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.sh
+[5.314s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.zsh
+[5.315s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.dsv
+[5.315s] -- Installing: /home/adhil/ad_ws/install/wheels/share/wheels/package.dsv
+[5.315s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/packages/wheels
+[5.315s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/cmake/wheelsConfig.cmake
+[5.315s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/cmake/wheelsConfig-version.cmake
+[5.315s] -- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/package.xml
+[5.316s] Invoked command in '/home/adhil/ad_ws/build/wheels' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/adhil/ad_ws/build/wheels

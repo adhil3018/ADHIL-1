@@ -1,0 +1,16 @@
+/home/adhil/ad_ws/install/wheels/lib/wheels/publisher
+/home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/package_run_dependencies/wheels
+/home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/parent_prefix_path/wheels
+/home/adhil/ad_ws/install/wheels/share/wheels/environment/ament_prefix_path.sh
+/home/adhil/ad_ws/install/wheels/share/wheels/environment/ament_prefix_path.dsv
+/home/adhil/ad_ws/install/wheels/share/wheels/environment/path.sh
+/home/adhil/ad_ws/install/wheels/share/wheels/environment/path.dsv
+/home/adhil/ad_ws/install/wheels/share/wheels/local_setup.bash
+/home/adhil/ad_ws/install/wheels/share/wheels/local_setup.sh
+/home/adhil/ad_ws/install/wheels/share/wheels/local_setup.zsh
+/home/adhil/ad_ws/install/wheels/share/wheels/local_setup.dsv
+/home/adhil/ad_ws/install/wheels/share/wheels/package.dsv
+/home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/packages/wheels
+/home/adhil/ad_ws/install/wheels/share/wheels/cmake/wheelsConfig.cmake
+/home/adhil/ad_ws/install/wheels/share/wheels/cmake/wheelsConfig-version.cmake
+/home/adhil/ad_ws/install/wheels/share/wheels/package.xml
