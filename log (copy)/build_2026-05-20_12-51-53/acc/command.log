@@ -1,0 +1,1 @@
+Invoking command in '/home/adhil/ad_ws/build/acc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/adhil/ad_ws/src/acc -DCMAKE_INSTALL_PREFIX=/home/adhil/ad_ws/install/acc

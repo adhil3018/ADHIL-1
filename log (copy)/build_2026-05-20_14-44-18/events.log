@@ -1,0 +1,90 @@
+[0.000000] (-) TimerEvent: {}
+[0.000166] (wheels) JobQueued: {'identifier': 'wheels', 'dependencies': OrderedDict()}
+[0.000303] (wheels) JobStarted: {'identifier': 'wheels'}
+[0.004463] (wheels) JobProgress: {'identifier': 'wheels', 'progress': 'cmake'}
+[0.004766] (wheels) JobProgress: {'identifier': 'wheels', 'progress': 'build'}
+[0.005156] (wheels) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/adhil/ad_ws/build/wheels', '--', '-j12', '-l12'], 'cwd': '/home/adhil/ad_ws/build/wheels', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'adhil'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhil'), ('OLDPWD', '/home/adhil/ad_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1654'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/adhil/ad_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhil'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'adhil'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/adhil-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:@/tmp/.ICE-unix/1623,unix/adhil-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:/tmp/.ICE-unix/1623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5446d251_9143_47a9_b15b_3c8f8fb47438'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_IN'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.2B7EP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.95'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/adhil/ad_ws/install/wheels:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/adhil/ad_ws/build/wheels'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/adhil/ad_ws/install/wheels:/opt/ros/humble')]), 'shell': False}
+[0.035765] (wheels) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target subscriber\x1b[0m\n'}
+[0.036507] (wheels) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publisher\x1b[0m\n'}
+[0.045529] (wheels) StdoutLine: {'line': b'[ 75%] Built target publisher\n'}
+[0.045659] (wheels) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/subscriber.dir/scripts/subscriber.cpp.o\x1b[0m\n'}
+[0.099984] (-) TimerEvent: {}
+[0.200296] (-) TimerEvent: {}
+[0.300619] (-) TimerEvent: {}
+[0.400956] (-) TimerEvent: {}
+[0.501279] (-) TimerEvent: {}
+[0.601607] (-) TimerEvent: {}
+[0.701936] (-) TimerEvent: {}
+[0.802260] (-) TimerEvent: {}
+[0.902599] (-) TimerEvent: {}
+[1.002930] (-) TimerEvent: {}
+[1.103254] (-) TimerEvent: {}
+[1.203600] (-) TimerEvent: {}
+[1.303958] (-) TimerEvent: {}
+[1.404299] (-) TimerEvent: {}
+[1.504626] (-) TimerEvent: {}
+[1.604961] (-) TimerEvent: {}
+[1.705285] (-) TimerEvent: {}
+[1.805622] (-) TimerEvent: {}
+[1.905956] (-) TimerEvent: {}
+[2.006282] (-) TimerEvent: {}
+[2.106619] (-) TimerEvent: {}
+[2.206943] (-) TimerEvent: {}
+[2.307277] (-) TimerEvent: {}
+[2.407616] (-) TimerEvent: {}
+[2.507954] (-) TimerEvent: {}
+[2.608290] (-) TimerEvent: {}
+[2.708623] (-) TimerEvent: {}
+[2.808949] (-) TimerEvent: {}
+[2.909279] (-) TimerEvent: {}
+[3.009600] (-) TimerEvent: {}
+[3.109948] (-) TimerEvent: {}
+[3.210283] (-) TimerEvent: {}
+[3.310597] (-) TimerEvent: {}
+[3.410924] (-) TimerEvent: {}
+[3.511235] (-) TimerEvent: {}
+[3.611562] (-) TimerEvent: {}
+[3.711885] (-) TimerEvent: {}
+[3.812206] (-) TimerEvent: {}
+[3.912534] (-) TimerEvent: {}
+[4.012853] (-) TimerEvent: {}
+[4.113107] (-) TimerEvent: {}
+[4.213426] (-) TimerEvent: {}
+[4.313750] (-) TimerEvent: {}
+[4.414061] (-) TimerEvent: {}
+[4.514370] (-) TimerEvent: {}
+[4.614696] (-) TimerEvent: {}
+[4.715006] (-) TimerEvent: {}
+[4.815318] (-) TimerEvent: {}
+[4.915640] (-) TimerEvent: {}
+[5.015980] (-) TimerEvent: {}
+[5.070983] (wheels) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable subscriber\x1b[0m\n'}
+[5.116148] (-) TimerEvent: {}
+[5.216415] (-) TimerEvent: {}
+[5.295037] (wheels) StdoutLine: {'line': b'[100%] Built target subscriber\n'}
+[5.301744] (wheels) CommandEnded: {'returncode': 0}
+[5.302162] (wheels) JobProgress: {'identifier': 'wheels', 'progress': 'install'}
+[5.307625] (wheels) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/adhil/ad_ws/build/wheels'], 'cwd': '/home/adhil/ad_ws/build/wheels', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'adhil'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhil'), ('OLDPWD', '/home/adhil/ad_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1654'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/adhil/ad_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhil'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'adhil'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/adhil-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:@/tmp/.ICE-unix/1623,unix/adhil-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:/tmp/.ICE-unix/1623'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5446d251_9143_47a9_b15b_3c8f8fb47438'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_IN'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.2B7EP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.95'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/adhil/ad_ws/install/wheels:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/adhil/ad_ws/build/wheels'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/adhil/ad_ws/install/wheels:/opt/ros/humble')]), 'shell': False}
+[5.312079] (wheels) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.312169] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/lib/wheels/publisher\n'}
+[5.312301] (wheels) StdoutLine: {'line': b'-- Installing: /home/adhil/ad_ws/install/wheels/lib/wheels/subscriber\n'}
+[5.314323] (wheels) StdoutLine: {'line': b'-- Set runtime path of "/home/adhil/ad_ws/install/wheels/lib/wheels/subscriber" to ""\n'}
+[5.314388] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/package_run_dependencies/wheels\n'}
+[5.314455] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/parent_prefix_path/wheels\n'}
+[5.314496] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/ament_prefix_path.sh\n'}
+[5.314534] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/ament_prefix_path.dsv\n'}
+[5.314592] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/path.sh\n'}
+[5.314643] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/environment/path.dsv\n'}
+[5.314706] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.bash\n'}
+[5.314743] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.sh\n'}
+[5.314776] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.zsh\n'}
+[5.314810] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/local_setup.dsv\n'}
+[5.314842] (wheels) StdoutLine: {'line': b'-- Installing: /home/adhil/ad_ws/install/wheels/share/wheels/package.dsv\n'}
+[5.314896] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/ament_index/resource_index/packages/wheels\n'}
+[5.314956] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/cmake/wheelsConfig.cmake\n'}
+[5.314989] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/cmake/wheelsConfig-version.cmake\n'}
+[5.315020] (wheels) StdoutLine: {'line': b'-- Up-to-date: /home/adhil/ad_ws/install/wheels/share/wheels/package.xml\n'}
+[5.315936] (wheels) CommandEnded: {'returncode': 0}
+[5.316477] (-) TimerEvent: {}
+[5.326033] (wheels) JobEnded: {'identifier': 'wheels', 'rc': 0}
+[5.326380] (-) EventReactorShutdown: {}
